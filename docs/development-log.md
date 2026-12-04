@@ -1,0 +1,9 @@
+# Development log — integrated history documentation
+
+The source cutoff is 5b6f80fc41ac8119568ed571caed781c4c853129. The observed 15-commit main chain starts with a Vite scaffold and ends with the 1.1.0 media/collaboration release. The reviewed evidence distinguishes a FIG ZIP design editor from unrelated ML annotation products.
+
+The new Markdown source has eight evidence-linked sections, each with Korean, English and Japanese text. A deliberately restricted grammar is compiled into a typed React component; no HTML injection or runtime evaluation is used. The standalone history.html entry reuses the application's CSS tokens while keeping editor interactions unchanged. npm prebuild/predev generate the component before TypeScript/Vite; the lockfile and dependencies are unchanged. The checked-in output is reproducible using npm run history:generate and npm run history:check. npm run history:test exercises the parser.
+
+During this authoring session, the same pure generator function executed seven checks in the JavaScript tool runtime: deterministic output, changed text, preservation of English text, rejection of missing language, raw HTML, foreign URL and duplicate evidence. These are not npm/Vite or browser results. Local checkout failed: git clone --no-checkout https://github.com/hslcrb/LabelStudio.git returned exit 128, fatal: unable to access 'https://github.com/hslcrb/LabelStudio.git/': Could not resolve host: github.com. Product dependency install, compilation, Vitest, Electron packaging, visual/accessibility regression and live deployment are unverified.
+
+Next: clean checkout, npm ci, npm run history:test, npm run history:check, npm run build, npm test, npm run lint, npm run server:typecheck; inspect dist/history.html in a browser and the existing editor, verify Japanese/Korean fonts and keyboard navigation. Complete historical per-parent diffs and binary asset review. No collaboration server or access policy change is included.
