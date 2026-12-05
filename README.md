@@ -527,3 +527,7 @@ Not yet a production collaboration platform:
 - No real-time cursor/presence service
 
 These limitations are deliberate boundaries of the v1.1.0 local-first release.
+
+## Development history
+
+Read the [KO/EN/JA development history](docs/integrated-history.md) and [documentation implementation log](docs/development-log.md). The web build includes `history.html`; regenerate with `npm run history:generate` and check with `npm run history:check`.

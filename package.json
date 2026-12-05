@@ -18,7 +18,12 @@
     "dist:win": "npm run build && electron-builder --win nsis --x64",
     "dist:win:zip": "npm run build && electron-builder --win zip --x64",
     "dist:win:portable": "npm run build && electron-builder --win portable --x64",
-    "dist:linux": "npm run build && electron-builder --linux AppImage --x64"
+    "dist:linux": "npm run build && electron-builder --linux AppImage --x64",
+    "prebuild": "node scripts/generate-history.mjs",
+    "predev": "node scripts/generate-history.mjs",
+    "history:generate": "node scripts/generate-history.mjs",
+    "history:check": "node scripts/generate-history.mjs --check",
+    "history:test": "node --test scripts/history.test.mjs"
   },
   "dependencies": {
     "fflate": "^0.8.3",
@@ -60,7 +65,9 @@
       "target": [
         {
           "target": "nsis",
-          "arch": ["x64"]
+          "arch": [
+            "x64"
+          ]
         }
       ],
       "icon": "build/icon.png"
