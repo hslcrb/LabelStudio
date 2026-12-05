@@ -1,7 +1,7 @@
 export function generate(md) {
   const langs=["ko","en","ja"];
   const lines=md.replace(/\r\n/g,"\n").trim().split("\n");
-  if(lines.shift()!=="# LabelStudio — Integrated development history") throw Error("Invalid title");
+  if(lines.shift()!=="# LabelStudio · Integrated development history") throw Error("Invalid title");
   const rows=[]; let row=null, lang=null;
   for(const raw of lines) {
     const line=raw.trim(); if(!line) continue;
