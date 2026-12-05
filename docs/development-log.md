@@ -1,4 +1,4 @@
-# Development log — integrated history documentation
+# Development log · integrated history documentation
 
 The source cutoff is 5b6f80fc41ac8119568ed571caed781c4c853129. The observed 15-commit main chain starts with a Vite scaffold and ends with the 1.1.0 media/collaboration release. The reviewed evidence distinguishes a FIG ZIP design editor from unrelated ML annotation products.
 

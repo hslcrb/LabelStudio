@@ -1,4 +1,4 @@
-# LabelStudio — Integrated development history
+# LabelStudio · Integrated development history
 
 ## E001 | https://github.com/hslcrb/LabelStudio/commit/b1171aae1d204f76a3866bd96006e6fa88820b0a
 ### ko
